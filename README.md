@@ -71,12 +71,12 @@ Product Designer com experiência na Alphacode (2021–2023) e no Banco do Brasi
 
 ## Ferramentas
 
-Figma (Avançado)
-Miro
-Hotjar
-Claude
-Chat GPT
-Antropic
+Figma (Avançado),
+Miro,
+Hotjar,
+Claude,
+Chat GPT,
+Antropic.
 
 ## Formação e idiomas
 
