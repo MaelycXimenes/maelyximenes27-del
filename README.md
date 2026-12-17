@@ -73,5 +73,11 @@ Product Designer com experiência na Alphacode (2021–2023) e no Banco do Brasi
 
 ## Formação e idiomas
 
+- Scrum: Planejamento e Desenvolvimento Ágeis, Microsoft, 05/2026
+- Hacks de IA para Produtividade, Microsoft, 04/2026
+- Avaliação Heurística, Microsoft, 03/2026
+- IA Generativa para Profissionais Criativos: Oportunidades, Desafios e Ética, Microsoft, 02/2026
+- Certificado UX/UI, Microsoft, 01/2026
+- UX Design, EBAC, 2023
 - Tecnólogo em Design Gráfico, Universidade Cruzeiro do Sul (2021)
 - Português (nativo), inglês (avançado), espanhol (conversação)
