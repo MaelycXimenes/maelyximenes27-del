@@ -23,13 +23,12 @@ Product Designer com experiência na Alphacode (2021–2023) e no Banco do Brasi
 
 ## Projetos
 
-[![Pet Care: ver case completo](assets/pet-care.svg)](projetos/pet-care.md)
-
-[![China inBox: ver case completo](assets/china-inbox.svg)](projetos/china-inbox.md)
-
-[![Gurumê: ver case completo](assets/gurume.svg)](projetos/gurume.md)
-
-[![Madero: ver case completo](assets/madero.svg)](projetos/madero.md)
+<p align="center">
+<a href="projetos/pet-care.md"><img src="assets/pet-care.svg" width="49%" alt="Pet Care: ver case completo"></a>
+<a href="projetos/china-inbox.md"><img src="assets/china-inbox.svg" width="49%" alt="China inBox: ver case completo"></a>
+<a href="projetos/gurume.md"><img src="assets/gurume.svg" width="49%" alt="Gurumê: ver case completo"></a>
+<a href="projetos/madero.md"><img src="assets/madero.svg" width="49%" alt="Madero: ver case completo"></a>
+</p>
 
 ## Ferramentas
 
