@@ -1,3 +1,5 @@
+![Mosaico](assets/mosaico.svg)
+
 # Olá, eu sou a Maély Ximenes 👩🏻‍💻
 
 **Product Designer UX | UI** · Barueri, SP
@@ -21,53 +23,13 @@ Product Designer com experiência na Alphacode (2021–2023) e no Banco do Brasi
 
 ## Projetos
 
-<!-- Em cada projeto, substitua os trechos entre colchetes e apague o que não usar. -->
+[![Pet Care: ver case completo](assets/pet-care.svg)](projetos/pet-care.md)
 
-### 1. Pet Care
-> Um app com duas necessidades, compra e viajar tranquilo
+[![China inBox: ver case completo](assets/china-inbox.svg)](projetos/china-inbox.md)
 
-- **Problema:** 80% dos entrevistados usam 2+ canais (Fragmentação), 80% citam medo de deixar o pet, preferem amigos, mas se os amigos já possuem pets? (Insegurança) Falta de histórico, avaliações e prova de que o pet está bem. 100% querem acompanhamento em tempo real (Falta de controle) Sem status de pedido e reserva, o tutor precisa perguntar a toda hora. Loja, grupos de WhatsApp e indicações: nada conversa entre si.
-- **Meu papel:** Pesquisa com tutores e cuidadores, personas, arquitetura de informação, fluxos, wireframes, Ul de alta fidelidade e design system.
-- **Processo:** [pesquisa, decisões, testes]
-- **Resultado:** [preencher]
-- **Estudo de caso:** [adicionar link]
+[![Gurumê: ver case completo](assets/gurume.svg)](projetos/gurume.md)
 
-(<img width="1440" height="1352" alt="01 · Hero" src="https://github.com/user-attachments/assets/e73388db-f39e-4a34-b975-5b3d5a1b83c9" />
-
-### 2. China inBox
-> [Uma frase sobre o produto]
-
-- **Problema:** [preencher]
-- **Meu papel:** [preencher]
-- **Processo:** [pesquisa, decisões, testes]
-- **Resultado:** [preencher]
-- **Estudo de caso:** [adicionar link]
-
-![Capa do projeto China inBox](https://placehold.co/1200x630?text=China+inBox)
-
-### 3. Gurumê
-> [Uma frase sobre o produto]
-
-- **Problema:** [preencher]
-- **Meu papel:** [preencher]
-- **Processo:** [pesquisa, decisões, testes]
-- **Resultado:** [preencher]
-- **Estudo de caso:** [adicionar link]
-
-![Capa do projeto Gurumê](https://placehold.co/1200x630?text=Gurume)
-
-### 4. Madero
-> [Uma frase sobre o produto]
-
-- **Problema:** [preencher]
-- **Meu papel:** [preencher]
-- **Processo:** [pesquisa, decisões, testes]
-- **Resultado:** [preencher]
-- **Estudo de caso:** [adicionar link]
-
-![Capa do projeto Madero](https://placehold.co/1200x630?text=Madero)
-
-<!-- Novo projeto: copie um bloco acima e troque o nome. -->
+[![Madero: ver case completo](assets/madero.svg)](projetos/madero.md)
 
 ## Ferramentas
 
