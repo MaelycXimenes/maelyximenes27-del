@@ -2,8 +2,8 @@
 
 **Product Designer UX | UI** · Barueri, SP
 
-[![E-mail](https://img.shields.io/badge/E--mail-maelyximenes27%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maelyximenes27@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-maely--ximenes-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maely-ximenes)
+<a href="mailto:maelyximenes27@gmail.com"><img src="assets/gmail.svg" width="20" alt="Ícone do Gmail"> Email</a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/maely-ximenes"><img src="assets/linkedin.svg" width="20" alt="Ícone do LinkedIn"> LinkedIn</a>
 
 ## Sobre mim
 
